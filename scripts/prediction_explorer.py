@@ -82,7 +82,7 @@ a { color: #1b66a5; }
   <div class="quad q4"><strong>4</strong> &mdash; Material conflict</div>
  </div>
  <p class="muted">Source: Cline Center Historical Phoenix Event Data, Variable Descriptions v1.3.0, PDF page 9 (printed page 7).
- <a href="Phoenix%20Event%20Data/source/Cline%20Center%20Historical%20Phoenix%20Event%20Data%20-%20Variable%20Descriptions%20-%20v1.3.0.pdf#page=9" target="_blank" rel="noopener noreferrer">Local documentation</a>
+ <a href="../Phoenix%20Event%20Data/source/Cline%20Center%20Historical%20Phoenix%20Event%20Data%20-%20Variable%20Descriptions%20-%20v1.3.0.pdf#page=9" target="_blank" rel="noopener noreferrer">Local documentation</a>
  &middot; <a href="https://doi.org/10.13012/B2IDB-0647142_V3" target="_blank" rel="noopener noreferrer">Dataset DOI</a>.
  Class 0 means Neutral and was excluded upstream. <code>max_quad_class</code> is the weak reference label; these IDs are categories, not numeric severity scores.</p>
  <div class="stats">
